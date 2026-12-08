@@ -10,4 +10,4 @@
 - Cloned my repo to my Mac 
 - Installed VS Code 
 - Made my first push from Terminal
-
+- Learned about tokens security 
